@@ -1,5 +1,4 @@
-# Sri Lanka Weekly Dengue Cases (Expanded and Cleaned)
-
+# Sri Lanka Weekly Dengue Cases (Updated upto 2026-12-14)
 Weekly dengue case counts by reporting area in Sri Lanka. This dataset builds on [thiyangt/denguedatahub](https://github.com/thiyangt/denguedatahub), adding newer weeks from reports published on ReliefWeb and applying cleaning steps.
 
 Prepared for the CM4371 Machine Learning & Pattern Recognition assignment.
